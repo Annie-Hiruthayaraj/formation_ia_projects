@@ -1,0 +1,30 @@
+[project]
+name = "prepa-ia-sprint1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Annie Hiruthayaraj", email = "ahiruthayaraj@clever-age.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "pandas>=3.1.2",
+    "pandera[pandas]>=0.37.1",
+    "psycopg[binary]>=3.3.10",
+    "sqlalchemy>=2.1.10",
+    "sqlglot>=30.41.0",
+]
+
+[project.scripts]
+prepa-ia-sprint1 = "prepa_ia_sprint1:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+]
